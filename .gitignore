@@ -1,0 +1,24 @@
+# Compiled class files
+*.class
+
+# Maven build output
+target/
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+
+# IDE - VS Code
+.vscode/
+
+# IDE - Eclipse
+.classpath
+.project
+.settings/
+
+# Environment / DB config
+*.env
+application-local.properties
+
+# OS files
+Thumbs.db
